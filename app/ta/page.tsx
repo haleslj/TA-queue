@@ -17,7 +17,15 @@ export default function TAPage() {
     const [queues, setQueues] = useState<{ question: QueueData, 'pass-off': QueueData }>({ question: {}, 'pass-off': {} });
 
     useEffect(() => {
+        const loggedIn = localStorage.getItem('ta-authenticated');
+        if (loggedIn) {
+            setIsAuthenticated(true);
+        }
+    }, []);
+
+    useEffect(() => {
         if (isAuthenticated) {
+            localStorage.setItem('ta-authenticated', 'true');
             const fetchQueues = async () => {
                 const currentQueues = await getQueues();
                 setQueues(currentQueues);
@@ -33,6 +41,11 @@ export default function TAPage() {
         if (password === 'your-secret-password') {
             setIsAuthenticated(true);
         }
+    }
+
+    const handleLogout = () => {
+        localStorage.removeItem('ta-authenticated');
+        setIsAuthenticated(false);
     }
 
     const handleRemove = async (station: number, queueType: 'question' | 'pass-off') => {
@@ -70,7 +83,10 @@ export default function TAPage() {
             <div className="max-w-7xl mx-auto">
                 <div className="flex justify-between items-center mb-8">
                     <h1 className="text-4xl font-bold">TA Dashboard</h1>
-                    <Link href="/" className="text-sm text-blue-400 hover:underline">← Back to Student View</Link>
+                    <div>
+                        <button onClick={handleLogout} className="text-sm text-red-400 hover:underline mr-4">Logout</button>
+                        <Link href="/" className="text-sm text-blue-400 hover:underline">← Back to Student View</Link>
+                    </div>
                 </div>
                 <TAControls onClearQuestion={() => handleClear('question')} onClearPassOff={() => handleClear('pass-off')} />
                 <div className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-8">

@@ -1,1 +1,33 @@
-\'use server\'\n\nimport { revalidatePath } from \'next/cache\';\nimport { kv } from \'@vercel/kv\';\n\nexport async function getQueues() {\n    const questionQueue = await kv.hgetall(\'question-queue\');\n    const passOffQueue = await kv.hgetall(\'pass-off-queue\');\n    return { question: questionQueue || {}, \'pass-off\': passOffQueue || {} };\n}\n\nexport async function joinQueue(station: number, queue: \'question\' | \'pass-off\') {\n    await kv.hset(`${queue}-queue`, { [station]: { timestamp: Date.now() } });\n    revalidatePath(\'/ta\');\n    revalidatePath(\`/station/${station}\`);\n}\n\nexport async function leaveQueue(station: number, queue: \'question\' | \'pass-off\') {\n    await kv.hdel(`${queue}-queue`, String(station));\n    revalidatePath(\'/ta\');\n    revalidatePath(\`/station/${station}\`);\n}\n\nexport async function clearQueue(queue: \'question\' | \'pass-off\') {\n    await kv.del(`${queue}-queue`);\n    revalidatePath(\'/ta\');\n}\n\nexport async function removeStudentFromQueue(station: number, queue: \'question\' | \'pass-off\') {\n    await kv.hdel(`${queue}-queue`, String(station));\n    revalidatePath(\'/ta\');\n    revalidatePath(\`/station/${station}\`);\n}\n
+'use server'
+
+import { revalidatePath } from 'next/cache';
+import { kv } from '@vercel/kv';
+
+export async function getQueues() {
+    const questionQueue = await kv.hgetall('question-queue');
+    const passOffQueue = await kv.hgetall('pass-off-queue');
+    return { question: questionQueue || {}, 'pass-off': passOffQueue || {} };
+}
+
+export async function joinQueue(station: number, queue: 'question' | 'pass-off') {
+    await kv.hset(`${queue}-queue`, { [station]: { timestamp: Date.now() } });
+    revalidatePath('/ta');
+    revalidatePath(`/station/${station}`);
+}
+
+export async function leaveQueue(station: number, queue: 'question' | 'pass-off') {
+    await kv.hdel(`${queue}-queue`, String(station));
+    revalidatePath('/ta');
+    revalidatePath(`/station/${station}`);
+}
+
+export async function clearQueue(queue: 'question' | 'pass-off') {
+    await kv.del(`${queue}-queue`);
+    revalidatePath('/ta');
+}
+
+export async function removeStudentFromQueue(station: number, queue: 'question' | 'pass-off') {
+    await kv.hdel(`${queue}-queue`, String(station));
+    revalidatePath('/ta');
+    revalidatePath(`/station/${station}`);
+}
