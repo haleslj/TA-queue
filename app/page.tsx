@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
+import { FaArrowRight, FaUserShield } from 'react-icons/fa';
 
 export default function Home() {
     const [stationNumber, setStationNumber] = useState('');
@@ -28,10 +29,14 @@ export default function Home() {
                         className="input-field text-center text-2xl"
                         required
                     />
-                    <button type="submit" className="button button-primary text-xl font-bold">Go to Station</button>
+                    <button type="submit" className="button button-primary text-xl font-bold flex items-center justify-center gap-2">
+                        Go to Station <FaArrowRight />
+                    </button>
                 </form>
                 <div className="mt-8">
-                    <a href="/ta" className="button button-secondary text-sm">TA Login</a>
+                    <a href="/ta" className="button button-secondary text-sm flex items-center justify-center gap-2">
+                        <FaUserShield /> TA Login
+                    </a>
                 </div>
             </div>
         </div>

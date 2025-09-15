@@ -4,7 +4,7 @@ import { revalidatePath } from 'next/cache'
 import { database } from '../lib/firebase';
 import { ref, set, get, remove } from 'firebase/database';
 
-const TA_PASSWORD = 'your-secret-password'; // Replace with a more secure method
+const TA_PASSWORD = 'ecenTA'; // Replace with a more secure method
 
 export async function verifyTa(password: string) {
     if (password === TA_PASSWORD) {

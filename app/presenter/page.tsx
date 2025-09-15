@@ -6,6 +6,7 @@ import { removeFromQueue, verifyTa } from '../actions';
 import Queue from '../../components/Queue';
 import { database } from '../../lib/firebase';
 import { ref, onValue } from 'firebase/database';
+import { FaArrowLeft } from 'react-icons/fa';
 
 interface QueueItem {
   timestamp: number;
@@ -62,7 +63,9 @@ export default function PresenterPage() {
           </div>
         )}
         <div className="flex justify-center mt-8">
-          <Link href="/ta" className="button button-secondary text-sm">← Back to TA Dashboard</Link>
+          <Link href="/ta" className="button button-secondary text-sm flex items-center gap-2">
+            <FaArrowLeft /> Back to TA Dashboard
+          </Link>
         </div>
       </div>
     </div>

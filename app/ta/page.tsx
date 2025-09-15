@@ -7,6 +7,7 @@ import TAControls from '../../components/TAControls';
 import Queue from '../../components/Queue';
 import { database } from '../../lib/firebase';
 import { ref, onValue } from 'firebase/database';
+import { FaChalkboardTeacher, FaArrowRight, FaArrowLeft } from 'react-icons/fa';
 
 interface QueueItem {
   timestamp: number;
@@ -63,8 +64,12 @@ export default function TAPage() {
         <div className="flex justify-between items-center mb-8">
           <h1 className="text-4xl font-extrabold">TA Dashboard</h1>
           <div className="flex gap-4">
-            <Link href="/presenter" className="button button-secondary text-sm">Presenter View →</Link>
-            <Link href="/" className="button button-secondary text-sm">← Back to Student View</Link>
+            <Link href="/presenter" className="button button-secondary text-sm flex items-center gap-2">
+              <FaChalkboardTeacher /> Presenter View <FaArrowRight />
+            </Link>
+            <Link href="/" className="button button-secondary text-sm flex items-center gap-2">
+              <FaArrowLeft /> Back to Student View
+            </Link>
           </div>
         </div>
         {isAuthenticated ? (

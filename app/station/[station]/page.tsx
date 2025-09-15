@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useState, use } from 'react';
 import Link from 'next/link';
 import { getQueues, joinQueue, leaveQueue } from '../../actions';
+import { FaQuestion, FaCheck, FaSignOutAlt, FaArrowLeft } from 'react-icons/fa';
 
 interface StationPageProps {
     params: {
@@ -27,7 +28,7 @@ export default function StationPage({ params }: StationPageProps) {
             setLoading(false);
         }
         fetchQueues();
-        const interval = setInterval(fetchQueues, 5000); // Poll for updates every 5 seconds
+        const interval = setInterval(fetchQueues, 5000);
         return () => clearInterval(interval);
     }, []);
 
@@ -77,22 +78,28 @@ export default function StationPage({ params }: StationPageProps) {
                         {isInPassOffQueue && 
                             <p className="text-4xl font-bold text-green-400">Position in Pass-off Queue: {passOffQueuePosition}</p> 
                         }
-                        <button onClick={handleLeave} className="button button-secondary mt-8 w-full">Leave Queue</button>
+                        <button onClick={handleLeave} className="button button-secondary mt-8 w-full flex items-center justify-center gap-2">
+                            <FaSignOutAlt /> Leave Queue
+                        </button>
                     </div>
                 ) : (
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <button onClick={handleJoinQuestion} className="button button-primary flex flex-col items-center justify-center p-8">
+                        <button onClick={handleJoinQuestion} className="button button-primary flex flex-col items-center justify-center p-8 gap-2">
+                            <FaQuestion size={24} />
                             <span>Join Question Queue</span>
                             <span className="text-lg mt-2">({queues.question ? Object.keys(queues.question).length : 0} students)</span>
                         </button>
-                        <button onClick={handleJoinPassOff} className="button button-primary flex flex-col items-center justify-center p-8" style={{backgroundColor: 'var(--color-accent)'}}>
+                        <button onClick={handleJoinPassOff} className="button button-primary flex flex-col items-center justify-center p-8 gap-2" style={{backgroundColor: 'var(--color-accent)'}}>
+                            <FaCheck size={24} />
                             <span>Join Pass-off Queue</span>
                             <span className="text-lg mt-2">({queues['pass-off'] ? Object.keys(queues['pass-off']).length : 0} students)</span>
                         </button>
                     </div>
                 )}
                 <div className="mt-8">
-                    <Link href="/" className="button button-secondary">Go to a different station</Link>
+                    <Link href="/" className="button button-secondary flex items-center justify-center gap-2">
+                        <FaArrowLeft /> Go to a different station
+                    </Link>
                 </div>
             </div>
         </div>
