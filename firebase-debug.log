@@ -70,3 +70,193 @@
 [error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
 [debug] [2025-09-15T03:56:44.231Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
 [debug] [2025-09-15T03:56:44.233Z] > authorizing via signed-in user (isaac.hales@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-09-15T17:54:46.984Z] Checked if tokens are valid: false, expires at: 1757911311437
+[debug] [2025-09-15T17:54:46.989Z] Checked if tokens are valid: false, expires at: 1757911311437
+[debug] [2025-09-15T17:54:46.992Z] > refreshing access token with scopes: []
+[debug] [2025-09-15T17:54:47.008Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-15T17:54:47.011Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-15T17:54:47.271Z] Checked if tokens are valid: false, expires at: 1757911311437
+[debug] [2025-09-15T17:54:47.273Z] Checked if tokens are valid: false, expires at: 1757911311437
+[debug] [2025-09-15T17:54:47.274Z] > refreshing access token with scopes: []
+[debug] [2025-09-15T17:54:47.276Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-15T17:54:47.276Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-15T17:54:47.284Z] Checked if tokens are valid: false, expires at: 1757911311437
+[debug] [2025-09-15T17:54:47.284Z] Checked if tokens are valid: false, expires at: 1757911311437
+[debug] [2025-09-15T17:54:47.285Z] > refreshing access token with scopes: []
+[debug] [2025-09-15T17:54:47.286Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-15T17:54:47.286Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-15T17:54:47.291Z] Checked if tokens are valid: false, expires at: 1757911311437
+[debug] [2025-09-15T17:54:47.292Z] Checked if tokens are valid: false, expires at: 1757911311437
+[debug] [2025-09-15T17:54:47.292Z] > refreshing access token with scopes: []
+[debug] [2025-09-15T17:54:47.292Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-15T17:54:47.293Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-15T17:54:47.300Z] Checked if tokens are valid: false, expires at: 1757911311437
+[debug] [2025-09-15T17:54:47.307Z] Checked if tokens are valid: false, expires at: 1757911311437
+[debug] [2025-09-15T17:54:47.307Z] > refreshing access token with scopes: []
+[debug] [2025-09-15T17:54:47.308Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-15T17:54:47.308Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-09-15T17:54:47.617Z] Checked if tokens are valid: false, expires at: 1757911311437
+[debug] [2025-09-15T17:54:47.617Z] Checked if tokens are valid: false, expires at: 1757911311437
+[debug] [2025-09-15T17:54:47.618Z] > refreshing access token with scopes: []
+[debug] [2025-09-15T17:54:47.623Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-15T17:54:47.624Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-15T17:54:47.630Z] Checked if tokens are valid: false, expires at: 1757911311437
+[debug] [2025-09-15T17:54:47.631Z] Checked if tokens are valid: false, expires at: 1757911311437
+[debug] [2025-09-15T17:54:47.634Z] > refreshing access token with scopes: []
+[debug] [2025-09-15T17:54:47.640Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-15T17:54:47.640Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-15T17:54:47.648Z] Checked if tokens are valid: false, expires at: 1757911311437
+[debug] [2025-09-15T17:54:47.649Z] Checked if tokens are valid: false, expires at: 1757911311437
+[debug] [2025-09-15T17:54:47.653Z] > refreshing access token with scopes: []
+[debug] [2025-09-15T17:54:47.656Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-15T17:54:47.656Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-15T17:54:47.663Z] Checked if tokens are valid: false, expires at: 1757911311437
+[debug] [2025-09-15T17:54:47.665Z] Checked if tokens are valid: false, expires at: 1757911311437
+[debug] [2025-09-15T17:54:47.666Z] > refreshing access token with scopes: []
+[debug] [2025-09-15T17:54:47.667Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-15T17:54:47.669Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-15T17:54:47.677Z] Checked if tokens are valid: false, expires at: 1757911311437
+[debug] [2025-09-15T17:54:47.680Z] Checked if tokens are valid: false, expires at: 1757911311437
+[debug] [2025-09-15T17:54:47.680Z] > refreshing access token with scopes: []
+[debug] [2025-09-15T17:54:47.681Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-09-15T17:54:47.681Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-15T17:54:47.820Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-15T17:54:47.820Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-15T17:54:47.866Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebasecrashlytics.googleapis.com [none]
+[debug] [2025-09-15T17:54:47.866Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebasecrashlytics.googleapis.com x-goog-quota-user=projects/queueing-aaae7
+[debug] [2025-09-15T17:54:47.900Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-15T17:54:47.900Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-15T17:54:47.928Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-09-15T17:54:47.928Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/queueing-aaae7
+[debug] [2025-09-15T17:54:47.970Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-15T17:54:47.971Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-15T17:54:47.993Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-09-15T17:54:47.993Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/queueing-aaae7
+[debug] [2025-09-15T17:54:48.015Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-15T17:54:48.015Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-15T17:54:48.042Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-09-15T17:54:48.042Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/queueing-aaae7
+[debug] [2025-09-15T17:54:48.054Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-15T17:54:48.054Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-15T17:54:48.075Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firestore.googleapis.com [none]
+[debug] [2025-09-15T17:54:48.076Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firestore.googleapis.com x-goog-quota-user=projects/queueing-aaae7
+[debug] [2025-09-15T17:54:48.109Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-15T17:54:48.110Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-15T17:54:48.130Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/ [none]
+[debug] [2025-09-15T17:54:48.131Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/ x-goog-quota-user=projects/queueing-aaae7
+[debug] [2025-09-15T17:54:48.158Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebasecrashlytics.googleapis.com 200
+[debug] [2025-09-15T17:54:48.166Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebasecrashlytics.googleapis.com [omitted]
+[debug] [2025-09-15T17:54:48.203Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-15T17:54:48.203Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-15T17:54:48.225Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-09-15T17:54:48.225Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/queueing-aaae7
+[debug] [2025-09-15T17:54:48.259Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-15T17:54:48.259Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-15T17:54:48.295Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/ [none]
+[debug] [2025-09-15T17:54:48.296Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/ x-goog-quota-user=projects/queueing-aaae7
+[debug] [2025-09-15T17:54:48.317Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-15T17:54:48.317Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-15T17:54:48.346Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firestore.googleapis.com [none]
+[debug] [2025-09-15T17:54:48.347Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firestore.googleapis.com x-goog-quota-user=projects/queueing-aaae7
+[debug] [2025-09-15T17:54:48.353Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-09-15T17:54:48.353Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-09-15T17:54:48.372Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebasecrashlytics.googleapis.com [none]
+[debug] [2025-09-15T17:54:48.373Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebasecrashlytics.googleapis.com x-goog-quota-user=projects/queueing-aaae7
+[debug] [2025-09-15T17:54:48.467Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebaseapphosting.googleapis.com 200
+[debug] [2025-09-15T17:54:48.468Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-09-15T17:54:48.469Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firestore.googleapis.com 200
+[debug] [2025-09-15T17:54:48.469Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firestore.googleapis.com [omitted]
+[debug] [2025-09-15T17:54:48.471Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebasedataconnect.googleapis.com 200
+[debug] [2025-09-15T17:54:48.471Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-09-15T17:54:48.512Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebaseapphosting.googleapis.com 200
+[debug] [2025-09-15T17:54:48.512Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-09-15T17:54:48.550Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebasedataconnect.googleapis.com 200
+[debug] [2025-09-15T17:54:48.550Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-09-15T17:54:48.788Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firestore.googleapis.com 200
+[debug] [2025-09-15T17:54:48.788Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firestore.googleapis.com [omitted]
+[debug] [2025-09-15T17:54:48.814Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebasecrashlytics.googleapis.com 200
+[debug] [2025-09-15T17:54:48.814Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebasecrashlytics.googleapis.com [omitted]
+[debug] [2025-09-15T17:54:48.926Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/ 200
+[debug] [2025-09-15T17:54:48.930Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/ [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-09-15T17:54:48.948Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-09-15T17:54:48.950Z] > authorizing via signed-in user (isaac.hales@gmail.com)
+[debug] [2025-09-15T17:54:49.042Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/ 200
+[debug] [2025-09-15T17:54:49.047Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/ [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-09-15T17:54:54.111Z] Checked if tokens are valid: true, expires at: 1757962487354
+[debug] [2025-09-15T17:54:54.113Z] Checked if tokens are valid: true, expires at: 1757962487354
+[debug] [2025-09-15T17:54:54.114Z] Checked if tokens are valid: true, expires at: 1757962487354
+[debug] [2025-09-15T17:54:54.115Z] Checked if tokens are valid: true, expires at: 1757962487354
+[debug] [2025-09-15T17:54:54.117Z] Checked if tokens are valid: true, expires at: 1757962487354
+[debug] [2025-09-15T17:54:54.118Z] Checked if tokens are valid: true, expires at: 1757962487354
+[debug] [2025-09-15T17:54:54.126Z] Checked if tokens are valid: true, expires at: 1757962487354
+[debug] [2025-09-15T17:54:54.127Z] Checked if tokens are valid: true, expires at: 1757962487354
+[debug] [2025-09-15T17:54:54.133Z] Checked if tokens are valid: true, expires at: 1757962487354
+[debug] [2025-09-15T17:54:54.135Z] Checked if tokens are valid: true, expires at: 1757962487354
+[debug] [2025-09-15T17:54:54.140Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/ [none]
+[debug] [2025-09-15T17:54:54.140Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/ x-goog-quota-user=projects/queueing-aaae7
+[debug] [2025-09-15T17:54:54.335Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firestore.googleapis.com [none]
+[debug] [2025-09-15T17:54:54.337Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firestore.googleapis.com x-goog-quota-user=projects/queueing-aaae7
+[debug] [2025-09-15T17:54:54.348Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-09-15T17:54:54.348Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/queueing-aaae7
+[debug] [2025-09-15T17:54:54.352Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebasecrashlytics.googleapis.com [none]
+[debug] [2025-09-15T17:54:54.353Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebasecrashlytics.googleapis.com x-goog-quota-user=projects/queueing-aaae7
+[debug] [2025-09-15T17:54:54.357Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-09-15T17:54:54.358Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/queueing-aaae7
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-09-15T17:54:54.601Z] Checked if tokens are valid: true, expires at: 1757962487354
+[debug] [2025-09-15T17:54:54.607Z] Checked if tokens are valid: true, expires at: 1757962487354
+[debug] [2025-09-15T17:54:54.608Z] Checked if tokens are valid: true, expires at: 1757962487354
+[debug] [2025-09-15T17:54:54.608Z] Checked if tokens are valid: true, expires at: 1757962487354
+[debug] [2025-09-15T17:54:54.610Z] Checked if tokens are valid: true, expires at: 1757962487354
+[debug] [2025-09-15T17:54:54.611Z] Checked if tokens are valid: true, expires at: 1757962487354
+[debug] [2025-09-15T17:54:54.612Z] Checked if tokens are valid: true, expires at: 1757962487354
+[debug] [2025-09-15T17:54:54.612Z] Checked if tokens are valid: true, expires at: 1757962487354
+[debug] [2025-09-15T17:54:54.613Z] Checked if tokens are valid: true, expires at: 1757962487354
+[debug] [2025-09-15T17:54:54.613Z] Checked if tokens are valid: true, expires at: 1757962487354
+[debug] [2025-09-15T17:54:54.613Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/ [none]
+[debug] [2025-09-15T17:54:54.613Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/ x-goog-quota-user=projects/queueing-aaae7
+[debug] [2025-09-15T17:54:54.619Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firestore.googleapis.com [none]
+[debug] [2025-09-15T17:54:54.619Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firestore.googleapis.com x-goog-quota-user=projects/queueing-aaae7
+[debug] [2025-09-15T17:54:54.623Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-09-15T17:54:54.623Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/queueing-aaae7
+[debug] [2025-09-15T17:54:54.630Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebasecrashlytics.googleapis.com [none]
+[debug] [2025-09-15T17:54:54.630Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebasecrashlytics.googleapis.com x-goog-quota-user=projects/queueing-aaae7
+[debug] [2025-09-15T17:54:54.636Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-09-15T17:54:54.636Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/queueing-aaae7
+[debug] [2025-09-15T17:54:54.857Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebasecrashlytics.googleapis.com 200
+[debug] [2025-09-15T17:54:54.860Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebasecrashlytics.googleapis.com [omitted]
+[debug] [2025-09-15T17:54:54.912Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebaseapphosting.googleapis.com 200
+[debug] [2025-09-15T17:54:54.912Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-09-15T17:54:54.922Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firestore.googleapis.com 200
+[debug] [2025-09-15T17:54:54.922Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firestore.googleapis.com [omitted]
+[debug] [2025-09-15T17:54:54.943Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebasedataconnect.googleapis.com 200
+[debug] [2025-09-15T17:54:54.943Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-09-15T17:54:54.967Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/ 200
+[debug] [2025-09-15T17:54:54.968Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/ [omitted]
+[debug] [2025-09-15T17:54:55.025Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firestore.googleapis.com 200
+[debug] [2025-09-15T17:54:55.025Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firestore.googleapis.com [omitted]
+[debug] [2025-09-15T17:54:55.053Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebasedataconnect.googleapis.com 200
+[debug] [2025-09-15T17:54:55.057Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-09-15T17:54:55.063Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebasecrashlytics.googleapis.com 200
+[debug] [2025-09-15T17:54:55.064Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebasecrashlytics.googleapis.com [omitted]
+[debug] [2025-09-15T17:54:55.081Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/ 200
+[debug] [2025-09-15T17:54:55.081Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/ [omitted]
+[debug] [2025-09-15T17:54:55.123Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebaseapphosting.googleapis.com 200
+[debug] [2025-09-15T17:54:55.123Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/queueing-aaae7/services/firebaseapphosting.googleapis.com [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-09-15T17:54:55.146Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-09-15T17:54:55.147Z] > authorizing via signed-in user (isaac.hales@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2025-09-15T17:54:55.197Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-09-15T17:54:55.197Z] > authorizing via signed-in user (isaac.hales@gmail.com)

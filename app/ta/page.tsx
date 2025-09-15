@@ -62,12 +62,14 @@ export default function TAPage() {
       <div className="max-w-7xl mx-auto card">
         <div className="flex justify-between items-center mb-8">
           <h1 className="text-4xl font-extrabold">TA Dashboard</h1>
-          <Link href="/" className="button button-secondary text-sm">← Back to Student View</Link>
+          <div className="flex gap-4">
+            <Link href="/presenter" className="button button-secondary text-sm">Presenter View →</Link>
+            <Link href="/" className="button button-secondary text-sm">← Back to Student View</Link>
+          </div>
         </div>
-        <TAControls isAuthenticated={isAuthenticated} onLoginSuccess={handleLoginSuccess} onLogout={handleLogout} />
         {isAuthenticated ? (
           <>
-            <div className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div className="mt-8 grid grid-cols-2 gap-8">
               <Queue title="Questions Queue" queue={queues.question || {}} queueType="question" isAuthenticated={isAuthenticated} onRemove={removeFromQueue} />
               <Queue title="Pass-offs Queue" queue={queues['pass-off'] || {}} queueType="pass-off" isAuthenticated={isAuthenticated} onRemove={removeFromQueue} />
             </div>
@@ -77,6 +79,7 @@ export default function TAPage() {
             <p className="text-xl">Please log in to view the queues.</p>
           </div>
         )}
+        <TAControls isAuthenticated={isAuthenticated} onLoginSuccess={handleLoginSuccess} onLogout={handleLogout} />
       </div>
     </div>
   );
