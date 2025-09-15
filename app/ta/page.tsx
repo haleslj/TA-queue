@@ -2,15 +2,24 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { getQueues, removeFromQueue, verifyTa } from '../actions';
+import { removeFromQueue, verifyTa } from '../actions';
 import TAControls from '../../components/TAControls';
 import Queue from '../../components/Queue';
-import StationMap from '../../components/StationMap';
 import { database } from '../../lib/firebase';
 import { ref, onValue } from 'firebase/database';
 
+interface QueueItem {
+  timestamp: number;
+}
+
+interface Queues {
+  [key: string]: { 
+    [key: string]: QueueItem 
+  };
+}
+
 export default function TAPage() {
-  const [queues, setQueues] = useState<{ [key: string]: { [key: string]: any } }>({});
+  const [queues, setQueues] = useState<Queues>({});
   const [isAuthenticated, setIsAuthenticated] = useState(false);
 
   useEffect(() => {
@@ -61,9 +70,6 @@ export default function TAPage() {
             <div className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-8">
               <Queue title="Questions Queue" queue={queues.question || {}} queueType="question" isAuthenticated={isAuthenticated} onRemove={removeFromQueue} />
               <Queue title="Pass-offs Queue" queue={queues['pass-off'] || {}} queueType="pass-off" isAuthenticated={isAuthenticated} onRemove={removeFromQueue} />
-            </div>
-            <div className="mt-8">
-              <StationMap queues={queues} />
             </div>
           </>
         ) : (
