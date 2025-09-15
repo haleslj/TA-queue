@@ -1,17 +1,24 @@
 'use client'
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { joinQueue } from '../app/actions';
 
 export default function JoinQueueForm() {
     const [stationNumber, setStationNumber] = useState('');
     const [queueType, setQueueType] = useState<'question' | 'pass-off'>('question');
 
+    useEffect(() => {
+        const storedStation = sessionStorage.getItem('stationNumber');
+        if (storedStation) {
+            setStationNumber(storedStation);
+        }
+    }, []);
+
     const handleSubmit = async (e: React.FormEvent) => {
         e.preventDefault();
         if (stationNumber) {
             await joinQueue(parseInt(stationNumber), queueType);
-            setStationNumber('');
+            sessionStorage.setItem('stationNumber', stationNumber);
         }
     };
 

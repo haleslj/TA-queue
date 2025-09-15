@@ -3,16 +3,21 @@
 import { useState } from 'react';
 import { verifyTa, clearQueue } from '../app/actions';
 
-export default function TAControls() {
+interface TAControlsProps {
+    isAuthenticated: boolean;
+    onLoginSuccess: (password: string) => void;
+    onLogout: () => void;
+}
+
+export default function TAControls({ isAuthenticated, onLoginSuccess, onLogout }: TAControlsProps) {
     const [password, setPassword] = useState('');
-    const [isAuthenticated, setIsAuthenticated] = useState(false);
     const [error, setError] = useState('');
 
     const handleLogin = async () => {
         const result = await verifyTa(password);
         if (result.success) {
-            setIsAuthenticated(true);
             setError('');
+            onLoginSuccess(password);
         } else {
             setError(result.message || 'Incorrect password');
         }
@@ -37,6 +42,7 @@ export default function TAControls() {
                     <button onClick={() => clearQueue('question')} className="bg-red-600 hover:bg-red-700 text-white p-2 rounded-lg">Clear Questions</button>
                     <button onClick={() => clearQueue('pass-off')} className="bg-red-600 hover:bg-red-700 text-white p-2 rounded-lg">Clear Pass-offs</button>
                     <button onClick={() => clearQueue('all')} className="bg-red-800 hover:bg-red-900 text-white p-2 rounded-lg">Clear All</button>
+                    <button onClick={onLogout} className="bg-gray-600 hover:bg-gray-700 text-white p-2 rounded-lg">Logout</button>
                 </div>
             )}
             {error && <p className="text-red-500 mt-2">{error}</p>}

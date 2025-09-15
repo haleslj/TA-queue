@@ -1,15 +1,14 @@
 'use client'
 
-import { leaveQueue } from '../app/actions';
-
 interface QueueProps {
     title: string;
     queue: { [key: string]: { timestamp: number } };
     queueType: 'question' | 'pass-off';
     isAuthenticated: boolean;
+    onRemove: (stationNumber: number, queueType: 'question' | 'pass-off') => void;
 }
 
-export default function Queue({ title, queue, queueType, isAuthenticated }: QueueProps) {
+export default function Queue({ title, queue, queueType, isAuthenticated, onRemove }: QueueProps) {
     const sortedQueue = Object.entries(queue).sort(([, a], [, b]) => a.timestamp - b.timestamp);
 
     return (
@@ -20,11 +19,12 @@ export default function Queue({ title, queue, queueType, isAuthenticated }: Queu
                     <li key={stationNumber} className="flex justify-between items-center bg-gray-700 p-2 rounded-lg">
                         <span>Station {stationNumber}</span>
                         {isAuthenticated && (
-                            <button onClick={() => leaveQueue(parseInt(stationNumber), queueType)} className="bg-yellow-600 hover:bg-yellow-700 text-white p-1 rounded-lg">Remove</button>
+                            <button onClick={() => onRemove(parseInt(stationNumber), queueType)} className="bg-yellow-600 hover:bg-yellow-700 text-white p-1 rounded-lg">Remove</button>
                         )}
                     </li>
                 ))}
             </ul>
+            {sortedQueue.length === 0 && <p className="text-gray-400">The queue is empty.</p>}
         </div>
     );
 }

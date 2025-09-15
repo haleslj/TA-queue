@@ -17,12 +17,20 @@ export async function joinQueue(stationNumber: number, queueType: 'question' | '
     const queueRef = ref(database, `queues/${queueType}/${stationNumber}`);
     await set(queueRef, { timestamp: Date.now() });
     revalidatePath('/');
+    revalidatePath('/ta');
 }
 
 export async function leaveQueue(stationNumber: number, queueType: 'question' | 'pass-off') {
     const queueRef = ref(database, `queues/${queueType}/${stationNumber}`);
     await remove(queueRef);
     revalidatePath('/');
+    revalidatePath('/ta');
+}
+
+export async function removeFromQueue(stationNumber: number, queueType: 'question' | 'pass-off') {
+    const queueRef = ref(database, `queues/${queueType}/${stationNumber}`);
+    await remove(queueRef);
+    revalidatePath('/ta');
 }
 
 export async function clearQueue(queueType: 'question' | 'pass-off' | 'all') {
@@ -32,6 +40,7 @@ export async function clearQueue(queueType: 'question' | 'pass-off' | 'all') {
         await remove(ref(database, `queues/${queueType}`));
     }
     revalidatePath('/');
+    revalidatePath('/ta');
 }
 
 export async function getQueues() {
