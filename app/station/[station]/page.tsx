@@ -60,16 +60,16 @@ export default function StationPage({ params }: StationPageProps) {
     }
 
     if (loading) {
-        return <div className="min-h-screen flex items-center justify-center bg-gray-900 text-white">Loading...</div>;
+        return <div className="min-h-screen flex items-center justify-center text-white">Loading...</div>;
     }
 
     return (
-        <div className="min-h-screen flex flex-col items-center justify-center bg-gray-900 text-white p-4">
-            <div className="w-full max-w-lg text-center">
-                <h1 className="text-6xl font-bold mb-2">Station {stationNumber}</h1>
+        <div className="min-h-screen flex flex-col items-center justify-center p-4">
+            <div className="w-full max-w-lg text-center card">
+                <h1 className="text-4xl font-extrabold mb-4">Station {stationNumber}</h1>
                 
                 {(isInQuestionQueue || isInPassOffQueue) ? (
-                    <div className="bg-gray-800 p-8 rounded-xl shadow-lg">
+                    <div className="p-8 rounded-xl shadow-lg">
                         <p className="text-2xl text-gray-300 mb-4">You are in the queue.</p>
                         {isInQuestionQueue && 
                             <p className="text-4xl font-bold text-blue-400">Position in Question Queue: {questionQueuePosition}</p> 
@@ -77,22 +77,22 @@ export default function StationPage({ params }: StationPageProps) {
                         {isInPassOffQueue && 
                             <p className="text-4xl font-bold text-green-400">Position in Pass-off Queue: {passOffQueuePosition}</p> 
                         }
-                        <button onClick={handleLeave} className="mt-8 bg-red-600 hover:bg-red-700 text-white p-4 rounded-lg text-xl font-bold w-full">Leave Queue</button>
+                        <button onClick={handleLeave} className="button button-secondary mt-8 w-full">Leave Queue</button>
                     </div>
                 ) : (
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <button onClick={handleJoinQuestion} className="bg-blue-600 hover:bg-blue-700 text-white p-8 rounded-lg text-2xl font-bold flex flex-col items-center justify-center">
+                        <button onClick={handleJoinQuestion} className="button button-primary flex flex-col items-center justify-center p-8">
                             <span>Join Question Queue</span>
-                            <span className="text-lg text-blue-200 mt-2">({queues.question ? Object.keys(queues.question).length : 0} students)</span>
+                            <span className="text-lg mt-2">({queues.question ? Object.keys(queues.question).length : 0} students)</span>
                         </button>
-                        <button onClick={handleJoinPassOff} className="bg-green-600 hover:bg-green-700 text-white p-8 rounded-lg text-2xl font-bold flex flex-col items-center justify-center">
+                        <button onClick={handleJoinPassOff} className="button button-primary flex flex-col items-center justify-center p-8" style={{backgroundColor: 'var(--color-accent)'}}>
                             <span>Join Pass-off Queue</span>
-                            <span className="text-lg text-green-200 mt-2">({queues['pass-off'] ? Object.keys(queues['pass-off']).length : 0} students)</span>
+                            <span className="text-lg mt-2">({queues['pass-off'] ? Object.keys(queues['pass-off']).length : 0} students)</span>
                         </button>
                     </div>
                 )}
                 <div className="mt-8">
-                    <Link href="/" className="text-sm text-gray-500 hover:text-gray-300 hover:underline">Go to a different station</Link>
+                    <Link href="/" className="button button-secondary">Go to a different station</Link>
                 </div>
             </div>
         </div>

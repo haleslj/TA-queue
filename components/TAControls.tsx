@@ -24,25 +24,25 @@ export default function TAControls({ isAuthenticated, onLoginSuccess, onLogout }
     };
 
     return (
-        <div className="bg-gray-800 p-4 rounded-lg mb-8">
-            <h2 className="text-xl font-bold mb-4">TA Controls</h2>
+        <div className="card p-6 mb-8">
+            <h2 className="text-2xl font-semibold mb-4">TA Controls</h2>
             {!isAuthenticated ? (
-                <div className="flex gap-2">
+                <div className="flex flex-col sm:flex-row gap-4">
                     <input
                         type="password"
                         placeholder="TA Password"
                         value={password}
                         onChange={(e) => setPassword(e.target.value)}
-                        className="bg-gray-700 p-2 rounded-lg text-white"
+                        className="input-field flex-grow"
                     />
-                    <button onClick={handleLogin} className="bg-blue-600 hover:bg-blue-700 text-white p-2 rounded-lg">Login</button>
+                    <button onClick={handleLogin} className="button button-primary">Login</button>
                 </div>
             ) : (
-                <div className="flex gap-2">
-                    <button onClick={() => clearQueue('question')} className="bg-red-600 hover:bg-red-700 text-white p-2 rounded-lg">Clear Questions</button>
-                    <button onClick={() => clearQueue('pass-off')} className="bg-red-600 hover:bg-red-700 text-white p-2 rounded-lg">Clear Pass-offs</button>
-                    <button onClick={() => clearQueue('all')} className="bg-red-800 hover:bg-red-900 text-white p-2 rounded-lg">Clear All</button>
-                    <button onClick={onLogout} className="bg-gray-600 hover:bg-gray-700 text-white p-2 rounded-lg">Logout</button>
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <button onClick={() => clearQueue('question')} className="button button-secondary" style={{backgroundColor: '#ef4444', color: 'white'}}>Clear Questions</button>
+                    <button onClick={() => clearQueue('pass-off')} className="button button-secondary" style={{backgroundColor: '#ef4444', color: 'white'}}>Clear Pass-offs</button>
+                    <button onClick={() => clearQueue('all')} className="button button-secondary" style={{backgroundColor: '#dc2626', color: 'white'}}>Clear All</button>
+                    <button onClick={onLogout} className="button button-secondary">Logout</button>
                 </div>
             )}
             {error && <p className="text-red-500 mt-2">{error}</p>}

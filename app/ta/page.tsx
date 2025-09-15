@@ -58,11 +58,11 @@ export default function TAPage() {
   };
 
   return (
-    <div className="min-h-screen bg-gray-900 text-white p-4 sm:p-6 lg:p-8">
-      <div className="max-w-7xl mx-auto">
+    <div className="min-h-screen p-4 sm:p-6 lg:p-8">
+      <div className="max-w-7xl mx-auto card">
         <div className="flex justify-between items-center mb-8">
-          <h1 className="text-4xl font-bold">TA Dashboard</h1>
-          <Link href="/" className="text-sm text-blue-400 hover:underline">← Back to Student View</Link>
+          <h1 className="text-4xl font-extrabold">TA Dashboard</h1>
+          <Link href="/" className="button button-secondary text-sm">← Back to Student View</Link>
         </div>
         <TAControls isAuthenticated={isAuthenticated} onLoginSuccess={handleLoginSuccess} onLogout={handleLogout} />
         {isAuthenticated ? (
@@ -73,7 +73,7 @@ export default function TAPage() {
             </div>
           </>
         ) : (
-          <div className="text-center bg-gray-800 p-8 rounded-lg">
+          <div className="text-center card p-8">
             <p className="text-xl">Please log in to view the queues.</p>
           </div>
         )}
