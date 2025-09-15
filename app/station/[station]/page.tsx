@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { getQueues, joinQueue, leaveQueue } from '../../actions';
+import { FaQuestion, FaCheck, FaSignOutAlt, FaArrowLeft } from 'react-icons/fa';
 
 interface StationPageProps {
     params: {
@@ -26,7 +27,7 @@ export default function StationPage({ params }: StationPageProps) {
             setLoading(false);
         }
         fetchQueues();
-        const interval = setInterval(fetchQueues, 5000); // Poll for updates every 5 seconds
+        const interval = setInterval(fetchQueues, 5000);
         return () => clearInterval(interval);
     }, []);
 
@@ -54,20 +55,19 @@ export default function StationPage({ params }: StationPageProps) {
     }
 
     if (loading) {
-        return (
-            <div className="min-h-screen flex items-center justify-center bg-gray-900 text-white pattern-bg">
-                <p className="text-2xl text-shadow-glow">Loading...</p>
-            </div>
-        );
+
+        return <div className="min-h-screen flex items-center justify-center text-white">Loading...</div>;
     }
 
     return (
-        <div className="min-h-screen flex flex-col items-center justify-center bg-gray-900 text-white p-4 pattern-bg">
-            <div className="w-full max-w-lg text-center bg-gray-900/80 backdrop-blur-sm p-8 rounded-2xl shadow-2xl">
-                <h1 className="text-6xl font-bold mb-2 text-shadow-glow">Station {stationNumber}</h1>
+        <div className="min-h-screen flex flex-col items-center justify-center p-4">
+            <div className="w-full max-w-lg text-center card">
+                <h1 className="text-4xl font-extrabold mb-4">Station {stationNumber}</h1>
                 
                 {(isInQuestionQueue || isInPassOffQueue) ? (
-                    <div className="space-y-6">
+                    <div className="p-8 rounded-xl shadow-lg">
+                        <p className="text-2xl text-gray-300 mb-4">You are in the queue.</p>
+
                         {isInQuestionQueue && 
                             <div className="bg-gray-800 p-6 rounded-xl shadow-lg text-center">
                                 <p className="text-2xl text-gray-300 mb-2">You are in the</p>
@@ -84,21 +84,32 @@ export default function StationPage({ params }: StationPageProps) {
                                 <button onClick={() => handleLeave('pass-off')} className="bg-red-600 hover:bg-red-700 text-white p-3 rounded-lg text-lg font-bold w-full transition-all duration-300 transform hover:scale-105">Leave Pass-off Queue</button>
                             </div>
                         }
+
+                        <button onClick={handleLeave} className="button button-secondary mt-8 w-full flex items-center justify-center gap-2">
+                            <FaSignOutAlt /> Leave Queue
+                        </button>
                     </div>
                 ) : (
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <button onClick={handleJoinQuestion} className="bg-blue-600 hover:bg-blue-700 text-white p-8 rounded-lg text-2xl font-bold flex flex-col items-center justify-center transition-all duration-300 transform hover:scale-105">
+                        <button onClick={handleJoinQuestion} className="button button-primary flex flex-col items-center justify-center p-8 gap-2">
+                            <FaQuestion size={24} />
+
                             <span>Join Question Queue</span>
-                            <span className="text-lg text-blue-200 mt-2">({queues.question ? Object.keys(queues.question).length : 0} students)</span>
+                            <span className="text-lg mt-2">({queues.question ? Object.keys(queues.question).length : 0} students)</span>
                         </button>
-                        <button onClick={handleJoinPassOff} className="bg-green-600 hover:bg-green-700 text-white p-8 rounded-lg text-2xl font-bold flex flex-col items-center justify-center transition-all duration-300 transform hover:scale-105">
+
+                        <button onClick={handleJoinPassOff} className="button button-primary flex flex-col items-center justify-center p-8 gap-2" style={{backgroundColor: 'var(--color-accent)'}}>
+                            <FaCheck size={24} />
+
                             <span>Join Pass-off Queue</span>
-                            <span className="text-lg text-green-200 mt-2">({queues['pass-off'] ? Object.keys(queues['pass-off']).length : 0} students)</span>
+                            <span className="text-lg mt-2">({queues['pass-off'] ? Object.keys(queues['pass-off']).length : 0} students)</span>
                         </button>
                     </div>
                 )}
                 <div className="mt-8">
-                    <Link href="/" className="text-sm text-gray-500 hover:text-gray-300 hover:underline">Go to a different station</Link>
+                    <Link href="/" className="button button-secondary flex items-center justify-center gap-2">
+                        <FaArrowLeft /> Go to a different station
+                    </Link>
                 </div>
             </div>
         </div>

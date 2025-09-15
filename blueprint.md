@@ -30,4 +30,13 @@ This document outlines the architecture and features of the TA Queue application
 
 ## Planned Changes
 
-- **Improved visual design:** I will continue to enhance the visual design of the application, focusing on creating a more polished and engaging user experience.
+
+- **Comprehensive UI/UX Redesign:** Implement a modern, intuitive, and visually appealing user interface across both student and TA views, adhering to contemporary design principles.
+  - **Color Palette:** Introduce a vibrant yet professional color scheme with a wide range of concentrations and hues to create an energetic look and feel. Utilize multi-layered drop shadows and color-infused glow effects for interactive elements.
+  - **Typography:** Select expressive and relevant typography. Emphasize font sizes (hero text, section headlines, list headlines, keywords) to improve readability and comprehension.
+  - **Layout & Spacing:** Ensure a visually balanced layout with clean spacing, promoting ease of use and content understanding.
+  - **Iconography:** Integrate modern, interactive icons to enhance user understanding and logical navigation.
+  - **Components:** Redesign buttons, text fields, and other interactive elements with modern styles, drop shadows, and subtle glow effects.
+  - **Responsiveness:** Ensure the application is fully mobile-responsive, adapting seamlessly to various screen sizes and devices.
+  - **Accessibility:** Implement accessibility best practices (A11Y) to cater to a diverse user base with varying abilities and preferences.
+- **TA Authentication:** Implement a more robust authentication system for the TA dashboard, ensuring that only authorized users can access the TA controls.
