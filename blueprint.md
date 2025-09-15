@@ -16,6 +16,9 @@ This document outlines the architecture and features of the TA Queue application
 ### TA Workflow
 
 - **Dedicated TA dashboard:** TAs have a separate dashboard, accessible via a link on the main page. The dashboard provides a comprehensive overview of both the "Question" and "Pass-off" queues.
+- **TA authentication:** The TA dashboard is protected by a simple password authentication system. TAs must enter a password to access the dashboard.
+- **Real-time queue updates:** The TA dashboard now updates in real-time, polling for changes every 5 seconds. This ensures that TAs always have the most up-to-date view of the queues.
+- **Individual student removal:** TAs can now remove individual students from either queue by clicking a "Remove" button next to the student's station number.
 - **Queue management:** TAs can view all students in each queue, along with their station numbers and the time they joined. They can remove individual students from the queue or clear the entire queue at once.
 - **Station map:** The dashboard includes a visual map of all lab stations, color-coded to indicate whether a station is empty, has a student with a question, or has a student waiting for a pass-off.
 
@@ -28,4 +31,4 @@ This document outlines the architecture and features of the TA Queue application
 ## Planned Changes
 
 - **Improved visual design:** I will continue to enhance the visual design of the application, focusing on creating a more polished and engaging user experience.
-- **TA authentication:** I will implement a more robust authentication system for the TA dashboard, ensuring that only authorized users can access the TA controls.
+- **Persistent TA authentication:** I will implement a more robust authentication system for the TA dashboard that persists across page refreshes.

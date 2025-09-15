@@ -1,32 +1,86 @@
+'use client'
+
+import { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { getQueues } from '../actions';
+import { getQueues, clearQueue, removeStudentFromQueue } from '../actions';
 import TAControls from '../../components/TAControls';
 import Queue from '../../components/Queue';
 import StationMap from '../../components/StationMap';
 
-export default async function TAPage() {
-  const queues = await getQueues();
+interface QueueData {
+    [key: string]: { timestamp: number };
+}
 
-  // A simple check for authentication state, in a real app this would be more robust
-  // For now, we assume if you're on this page, you might be a TA, but controls are locked.
-  const isAuthenticated = false; 
+export default function TAPage() {
+    const [isAuthenticated, setIsAuthenticated] = useState(false);
+    const [password, setPassword] = useState('');
+    const [queues, setQueues] = useState<{ question: QueueData, 'pass-off': QueueData }>({ question: {}, 'pass-off': {} });
 
-  return (
-    <div className="min-h-screen bg-gray-900 text-white p-4 sm:p-6 lg:p-8">
-      <div className="max-w-7xl mx-auto">
-        <div className="flex justify-between items-center mb-8">
-            <h1 className="text-4xl font-bold">TA Dashboard</h1>
-            <Link href="/" className="text-sm text-blue-400 hover:underline">← Back to Student View</Link>
+    useEffect(() => {
+        if (isAuthenticated) {
+            const fetchQueues = async () => {
+                const currentQueues = await getQueues();
+                setQueues(currentQueues);
+            }
+            fetchQueues();
+            const interval = setInterval(fetchQueues, 5000); // Poll for updates every 5 seconds
+            return () => clearInterval(interval);
+        }
+    }, [isAuthenticated]);
+
+    const handleLogin = (e: React.FormEvent) => {
+        e.preventDefault();
+        if (password === 'your-secret-password') {
+            setIsAuthenticated(true);
+        }
+    }
+
+    const handleRemove = async (station: number, queueType: 'question' | 'pass-off') => {
+        await removeStudentFromQueue(station, queueType);
+        const currentQueues = await getQueues();
+        setQueues(currentQueues);
+    }
+
+    const handleClear = async (queueType: 'question' | 'pass-off') => {
+        await clearQueue(queueType);
+        const currentQueues = await getQueues();
+        setQueues(currentQueues);
+    }
+
+    if (!isAuthenticated) {
+        return (
+            <div className="min-h-screen flex items-center justify-center bg-gray-900 text-white">
+                <form onSubmit={handleLogin} className="flex flex-col gap-4 p-8 bg-gray-800 rounded-lg shadow-lg">
+                    <h1 className="text-3xl font-bold text-center mb-4">TA Login</h1>
+                    <input
+                        type="password"
+                        placeholder="Password"
+                        value={password}
+                        onChange={(e) => setPassword(e.target.value)}
+                        className="bg-gray-700 p-3 rounded-lg text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    />
+                    <button type="submit" className="bg-blue-600 hover:bg-blue-700 text-white p-3 rounded-lg text-lg font-bold">Login</button>
+                </form>
+            </div>
+        );
+    }
+
+    return (
+        <div className="min-h-screen bg-gray-900 text-white p-4 sm:p-6 lg:p-8">
+            <div className="max-w-7xl mx-auto">
+                <div className="flex justify-between items-center mb-8">
+                    <h1 className="text-4xl font-bold">TA Dashboard</h1>
+                    <Link href="/" className="text-sm text-blue-400 hover:underline">← Back to Student View</Link>
+                </div>
+                <TAControls onClearQuestion={() => handleClear('question')} onClearPassOff={() => handleClear('pass-off')} />
+                <div className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <Queue title="Questions Queue" queue={queues.question || {}} queueType="question" onRemove={handleRemove} />
+                    <Queue title="Pass-offs Queue" queue={queues['pass-off'] || {}} queueType="pass-off" onRemove={handleRemove} />
+                </div>
+                <div className="mt-8">
+                    <StationMap queues={queues} />
+                </div>
+            </div>
         </div>
-        <TAControls />
-        <div className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-8">
-          <Queue title="Questions Queue" queue={queues.question || {}} queueType="question" isAuthenticated={isAuthenticated} />
-          <Queue title="Pass-offs Queue" queue={queues['pass-off'] || {}} queueType="pass-off" isAuthenticated={isAuthenticated} />
-        </div>
-        <div className="mt-8">
-          <StationMap queues={queues} />
-        </div>
-      </div>
-    </div>
-  );
+    );
 }
