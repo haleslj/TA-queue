@@ -47,44 +47,51 @@ export default function StationPage({ params }: StationPageProps) {
         setQueues(currentQueues);
     }
 
-    const handleLeave = async () => {
-        if (isInQuestionQueue) {
-            await leaveQueue(stationNumber, 'question');
-        }
-        if (isInPassOffQueue) {
-            await leaveQueue(stationNumber, 'pass-off');
-        }
+    const handleLeave = async (queue: 'question' | 'pass-off') => {
+        await leaveQueue(stationNumber, queue);
         const currentQueues = await getQueues();
         setQueues(currentQueues);
     }
 
     if (loading) {
-        return <div className="min-h-screen flex items-center justify-center bg-gray-900 text-white">Loading...</div>;
+        return (
+            <div className="min-h-screen flex items-center justify-center bg-gray-900 text-white pattern-bg">
+                <p className="text-2xl text-shadow-glow">Loading...</p>
+            </div>
+        );
     }
 
     return (
-        <div className="min-h-screen flex flex-col items-center justify-center bg-gray-900 text-white p-4">
-            <div className="w-full max-w-lg text-center">
-                <h1 className="text-6xl font-bold mb-2">Station {stationNumber}</h1>
+        <div className="min-h-screen flex flex-col items-center justify-center bg-gray-900 text-white p-4 pattern-bg">
+            <div className="w-full max-w-lg text-center bg-gray-900/80 backdrop-blur-sm p-8 rounded-2xl shadow-2xl">
+                <h1 className="text-6xl font-bold mb-2 text-shadow-glow">Station {stationNumber}</h1>
                 
                 {(isInQuestionQueue || isInPassOffQueue) ? (
-                    <div className="bg-gray-800 p-8 rounded-xl shadow-lg">
-                        <p className="text-2xl text-gray-300 mb-4">You are in the queue.</p>
+                    <div className="space-y-6">
                         {isInQuestionQueue && 
-                            <p className="text-4xl font-bold text-blue-400">Position in Question Queue: {questionQueuePosition}</p> 
+                            <div className="bg-gray-800 p-6 rounded-xl shadow-lg text-center">
+                                <p className="text-2xl text-gray-300 mb-2">You are in the</p>
+                                <p className="text-4xl font-bold text-blue-400 text-shadow-glow">Question Queue</p>
+                                <p className="text-5xl font-extrabold my-4">{questionQueuePosition}</p>
+                                <button onClick={() => handleLeave('question')} className="bg-red-600 hover:bg-red-700 text-white p-3 rounded-lg text-lg font-bold w-full transition-all duration-300 transform hover:scale-105">Leave Question Queue</button>
+                            </div>
                         }
                         {isInPassOffQueue && 
-                            <p className="text-4xl font-bold text-green-400">Position in Pass-off Queue: {passOffQueuePosition}</p> 
+                            <div className="bg-gray-800 p-6 rounded-xl shadow-lg text-center">
+                                <p className="text-2xl text-gray-300 mb-2">You are in the</p>
+                                <p className="text-4xl font-bold text-green-400 text-shadow-glow">Pass-off Queue</p>
+                                <p className="text-5xl font-extrabold my-4">{passOffQueuePosition}</p>
+                                <button onClick={() => handleLeave('pass-off')} className="bg-red-600 hover:bg-red-700 text-white p-3 rounded-lg text-lg font-bold w-full transition-all duration-300 transform hover:scale-105">Leave Pass-off Queue</button>
+                            </div>
                         }
-                        <button onClick={handleLeave} className="mt-8 bg-red-600 hover:bg-red-700 text-white p-4 rounded-lg text-xl font-bold w-full">Leave Queue</button>
                     </div>
                 ) : (
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <button onClick={handleJoinQuestion} className="bg-blue-600 hover:bg-blue-700 text-white p-8 rounded-lg text-2xl font-bold flex flex-col items-center justify-center">
+                        <button onClick={handleJoinQuestion} className="bg-blue-600 hover:bg-blue-700 text-white p-8 rounded-lg text-2xl font-bold flex flex-col items-center justify-center transition-all duration-300 transform hover:scale-105">
                             <span>Join Question Queue</span>
                             <span className="text-lg text-blue-200 mt-2">({queues.question ? Object.keys(queues.question).length : 0} students)</span>
                         </button>
-                        <button onClick={handleJoinPassOff} className="bg-green-600 hover:bg-green-700 text-white p-8 rounded-lg text-2xl font-bold flex flex-col items-center justify-center">
+                        <button onClick={handleJoinPassOff} className="bg-green-600 hover:bg-green-700 text-white p-8 rounded-lg text-2xl font-bold flex flex-col items-center justify-center transition-all duration-300 transform hover:scale-105">
                             <span>Join Pass-off Queue</span>
                             <span className="text-lg text-green-200 mt-2">({queues['pass-off'] ? Object.keys(queues['pass-off']).length : 0} students)</span>
                         </button>

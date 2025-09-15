@@ -1,7 +1,7 @@
 'use server'
 
 import { revalidatePath } from 'next/cache';
-import { database_get_data, database_set_data } from '../database';
+import { database_get_data, database_set_data } from './database';
 
 export async function getQueues() {
     const data = await database_get_data('/');
