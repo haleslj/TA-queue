@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
+
 import { removeFromQueue, verifyTa } from '../actions';
 import TAControls from '../../components/TAControls';
 import Queue from '../../components/Queue';
@@ -88,4 +89,5 @@ export default function TAPage() {
       </div>
     </div>
   );
+
 }

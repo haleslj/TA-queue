@@ -1,8 +1,8 @@
 'use server'
 
-import { revalidatePath } from 'next/cache'
-import { database } from '../lib/firebase';
-import { ref, set, get, remove } from 'firebase/database';
+import { revalidatePath } from 'next/cache';
+import { database_get_data, database_set_data } from './database';
+
 
 const TA_PASSWORD = 'ecenTA'; // Replace with a more secure method
 
@@ -40,14 +40,13 @@ export async function clearQueue(queueType: 'question' | 'pass-off' | 'all') {
         await remove(ref(database, `queues/${queueType}`));
     }
     revalidatePath('/');
+
+
     revalidatePath('/ta');
 }
 
-export async function getQueues() {
-    const queuesRef = ref(database, 'queues');
-    const snapshot = await get(queuesRef);
-    if (snapshot.exists()) {
-        return snapshot.val();
-    }
-    return { question: {}, 'pass-off': {} };
+export async function removeStudentFromQueue(station: number, queue: 'question' | 'pass-off') {
+    await database_set_data(`/${queue}/${station}`, null);
+    revalidatePath('/ta');
+    revalidatePath(`/station/${station}`);
 }

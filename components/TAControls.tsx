@@ -1,3 +1,4 @@
+
 'use client'
 
 import { useState } from 'react';
@@ -23,7 +24,10 @@ export default function TAControls({ isAuthenticated, onLoginSuccess, onLogout }
         }
     };
 
+
+export default function TAControls({ onClearQuestion, onClearPassOff }: TAControlsProps) {
     return (
+
         <div className="card p-6 mt-8">
             {!isAuthenticated ? (
                 <div className="flex flex-col sm:flex-row gap-4">
@@ -45,6 +49,7 @@ export default function TAControls({ isAuthenticated, onLoginSuccess, onLogout }
                 </div>
             )}
             {error && <p className="text-red-500 mt-2">{error}</p>}
+
         </div>
     );
 }

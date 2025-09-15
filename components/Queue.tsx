@@ -1,3 +1,4 @@
+
 'use client'
 
 interface QueueProps {
@@ -25,6 +26,7 @@ export default function Queue({ title, queue, queueType, isAuthenticated, onRemo
                 ))}
             </ul>
             {sortedQueue.length === 0 && <p className="text-gray-400">The queue is empty.</p>}
+
         </div>
     );
 }

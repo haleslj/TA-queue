@@ -1,4 +1,5 @@
 {
+
   "hosting": {
     "source": ".",
     "ignore": [
@@ -9,5 +10,6 @@
     "frameworksBackend": {
       "region": "us-central1"
     }
+
   }
 }

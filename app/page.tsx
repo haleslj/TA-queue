@@ -2,20 +2,26 @@
 
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
+
 import { FaArrowRight, FaUserShield } from 'react-icons/fa';
 
 export default function Home() {
-    const [stationNumber, setStationNumber] = useState('');
+    const [station, setStation] = useState('');
     const router = useRouter();
 
-    const handleSubmit = (e: React.FormEvent) => {
+    const handleStationChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+        setStation(e.target.value);
+    }
+
+    const handleGoToStation = (e: React.FormEvent) => {
         e.preventDefault();
-        if (stationNumber) {
-            router.push(`/station/${stationNumber}`);
+        if (station) {
+            router.push(`/station/${station}`);
         }
-    };
+    }
 
     return (
+
         <div className="min-h-screen flex flex-col items-center justify-center p-4">
             <div className="w-full max-w-md text-center card">
                 <h1 className="text-4xl font-extrabold mb-4">Welcome to the Lab</h1>
@@ -37,7 +43,11 @@ export default function Home() {
                     <a href="/ta" className="button button-secondary text-sm flex items-center justify-center gap-2">
                         <FaUserShield /> TA Login
                     </a>
+
                 </div>
+            </div>
+            <div className="absolute bottom-4 right-4 text-xs text-gray-600">
+                <p>Built with Next.js and Vercel KV</p>
             </div>
         </div>
     );
