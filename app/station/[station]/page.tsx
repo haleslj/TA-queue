@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useMemo, useState, use } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { getQueues, joinQueue, leaveQueue } from '../../actions';
 import { FaQuestion, FaCheck, FaSignOutAlt, FaArrowLeft } from 'react-icons/fa';
@@ -16,8 +16,7 @@ interface QueueData {
 }
 
 export default function StationPage({ params }: StationPageProps) {
-    const resolvedParams = use(params);
-    const stationNumber = useMemo(() => parseInt(resolvedParams.station), [resolvedParams.station]);
+    const stationNumber = useMemo(() => parseInt(params.station), [params.station]);
     const [queues, setQueues] = useState<{ question: QueueData, 'pass-off': QueueData }>({ question: {}, 'pass-off': {} });
     const [loading, setLoading] = useState(true);
 
